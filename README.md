@@ -204,3 +204,7 @@ portfolio project.
 ## License
 
 This project is licensed under the MIT License.
+
+## Dashboard Preview
+
+![Network Anomaly Detection Dashboard](screenshots/network-anomaly-dashboard.png)
